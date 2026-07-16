@@ -1,0 +1,7 @@
+Project Management Office Plan
+
+1. Requirement Collection
+2. Resource Allocation
+3. Execution
+4. Monitoring
+5. Closure
